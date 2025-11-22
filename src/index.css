@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand Colors: Warm, Soft, Nostalgic */
+  --color-primary: #E11D48; /* Rose Red (Love) - Replaces Indigo */
+  --color-secondary: #FCD34D; /* Honey Gold */
+  --color-bg: #FFF1F2; /* Very light Rose tint */
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}
